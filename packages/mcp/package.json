@@ -1,0 +1,25 @@
+{
+  "name": "@opvalid/mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "MCP server exposing opvalid validate_context.",
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "types": "./dist/server.d.ts",
+      "import": "./dist/server.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.22.0",
+    "@opvalid/core": "0.1.0",
+    "zod": "^3.25.76"
+  }
+}
