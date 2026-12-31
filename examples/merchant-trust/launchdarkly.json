@@ -1,0 +1,119 @@
+{
+  "items": [
+    {
+      "key": "trust-graphql",
+      "name": "Merchant trust GraphQL",
+      "kind": "boolean",
+      "description": "Merchant trust score via GraphQL.",
+      "variations": [{ "value": true }, { "value": false }],
+      "environments": {
+        "us-prod": {
+          "on": true,
+          "archived": false,
+          "rules": [],
+          "targets": [],
+          "contextTargets": [],
+          "prerequisites": [],
+          "fallthrough": { "variation": 0 },
+          "offVariation": 1
+        },
+        "eu-prod": {
+          "on": false,
+          "rules": [],
+          "targets": [],
+          "prerequisites": [],
+          "fallthrough": { "variation": 0 },
+          "offVariation": 1
+        },
+        "apac-prod": {
+          "on": true,
+          "rules": [],
+          "targets": [],
+          "prerequisites": [],
+          "fallthrough": {
+            "rollout": {
+              "variations": [
+                { "variation": 0, "weight": 50000 },
+                { "variation": 1, "weight": 50000 }
+              ]
+            }
+          },
+          "offVariation": 1
+        }
+      }
+    },
+    {
+      "key": "trust-rest",
+      "name": "Merchant trust REST",
+      "kind": "boolean",
+      "description": "Legacy REST merchant trust score.",
+      "variations": [{ "value": true }, { "value": false }],
+      "environments": {
+        "us-prod": {
+          "on": false,
+          "rules": [],
+          "targets": [],
+          "prerequisites": [],
+          "fallthrough": { "variation": 0 },
+          "offVariation": 1
+        },
+        "eu-prod": {
+          "on": true,
+          "rules": [],
+          "targets": [],
+          "prerequisites": [],
+          "fallthrough": { "variation": 0 },
+          "offVariation": 1
+        },
+        "apac-prod": {
+          "on": false,
+          "rules": [],
+          "targets": [],
+          "prerequisites": [],
+          "fallthrough": { "variation": 0 },
+          "offVariation": 1
+        }
+      }
+    },
+    {
+      "key": "trust-signal-experiment",
+      "name": "Trust signal experiment",
+      "kind": "boolean",
+      "description": "Extra graph signal, partial in the US.",
+      "variations": [{ "value": true }, { "value": false }],
+      "environments": {
+        "us-prod": {
+          "on": true,
+          "rules": [],
+          "targets": [],
+          "prerequisites": [],
+          "fallthrough": {
+            "rollout": {
+              "variations": [
+                { "variation": 0, "weight": 40000 },
+                { "variation": 1, "weight": 60000 }
+              ]
+            }
+          },
+          "offVariation": 1
+        },
+        "eu-prod": {
+          "on": false,
+          "rules": [],
+          "targets": [],
+          "prerequisites": [],
+          "fallthrough": { "variation": 0 },
+          "offVariation": 1
+        },
+        "apac-prod": {
+          "on": false,
+          "rules": [],
+          "targets": [],
+          "prerequisites": [],
+          "fallthrough": { "variation": 0 },
+          "offVariation": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "count": 3,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": 101,
+      "key": "trust-graphql",
+      "name": "Merchant trust GraphQL",
+      "active": true,
+      "deleted": false,
+      "filters": {
+        "groups": [
+          {
+            "properties": [],
+            "rollout_percentage": 100,
+            "variant": null
+          }
+        ],
+        "multivariate": null,
+        "payloads": {}
+      },
+      "rollout_percentage": 100,
+      "ensure_experience_continuity": false,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 102,
+      "key": "trust-rest",
+      "name": "Merchant trust REST",
+      "active": false,
+      "deleted": false,
+      "filters": {
+        "groups": [
+          {
+            "properties": [],
+            "rollout_percentage": 100,
+            "variant": null
+          }
+        ],
+        "multivariate": null,
+        "payloads": {}
+      },
+      "rollout_percentage": 100,
+      "ensure_experience_continuity": false,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 103,
+      "key": "trust-signal-experiment",
+      "name": "Trust signal experiment",
+      "active": true,
+      "deleted": false,
+      "filters": {
+        "groups": [
+          {
+            "properties": [],
+            "rollout_percentage": 40,
+            "variant": null
+          }
+        ],
+        "multivariate": null,
+        "payloads": {}
+      },
+      "rollout_percentage": 40,
+      "ensure_experience_continuity": true,
+      "status": "ACTIVE"
+    }
+  ]
+}

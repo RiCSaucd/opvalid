@@ -1,0 +1,20 @@
+version: 1
+deployments:
+  us-prod:
+    environment: us-prod
+    description: US production. GraphQL merchant trust is the live path.
+  eu-prod:
+    environment: eu-prod
+    description: EU production. Rolled back to the REST trust score.
+  apac-prod:
+    environment: apac-prod
+    description: APAC production. GraphQL is mid-rollout.
+
+supersedes:
+  - newer: trust-graphql
+    older: trust-rest
+    note: GraphQL replaced the REST merchant-trust score. EU rolled that successor back.
+    olderPaths:
+      - src/trust/restScore.ts
+    newerPaths:
+      - src/trust/graphqlScore.ts

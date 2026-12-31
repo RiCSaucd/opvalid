@@ -1,0 +1,4 @@
+schema: spec-driven
+created: 2026-11-05
+goal: Label retrieved code act-on, explain-only, or verify-first for a named
+  deployment from an existing flag export and supersedes.yml.
