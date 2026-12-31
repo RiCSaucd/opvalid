@@ -1,0 +1,31 @@
+{
+  "name": "opvalid",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Label retrieved code as act-on, explain-only, or verify-first for a deployment, using the feature-flag export you already have.",
+  "license": "MIT",
+  "bin": {
+    "opvalid": "./bin/opvalid.js"
+  },
+  "workspaces": [
+    "packages/*",
+    "site"
+  ],
+  "scripts": {
+    "build": "tsc -p packages/core && tsc -p packages/mcp && tsc -p packages/cli && npm run build -w site",
+    "test": "vitest run && tsc -p packages/core && tsc -p packages/mcp && tsc -p packages/cli && node scripts/prove.mjs",
+    "opvalid": "node packages/cli/dist/main.js",
+    "prove": "node scripts/prove.mjs",
+    "site:dev": "npm run dev -w site"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

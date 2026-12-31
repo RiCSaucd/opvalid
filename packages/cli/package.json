@@ -1,0 +1,20 @@
+{
+  "name": "@opvalid/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "opvalid command line.",
+  "license": "MIT",
+  "bin": {
+    "opvalid": "./dist/main.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@opvalid/core": "0.1.0",
+    "@opvalid/mcp": "0.1.0"
+  }
+}

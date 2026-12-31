@@ -1,0 +1,39 @@
+schema: spec-driven
+
+context: |
+  opvalid is an OSS TypeScript monorepo: packages/core, packages/cli, packages/mcp, and an Astro landing page in site/.
+  opvalid labels retrieved source for one deployment using an Unleash, LaunchDarkly, or PostHog export plus supersedes.yml.
+  Labels are act-on, explain-only, and verify-first. The pack must fit a token budget.
+  Flag-guard scanning in v1 covers TypeScript and JavaScript only.
+  Do not add hosted flag sync or accounts. The landing page is https://opvalid.netlify.app/ and the repository is https://github.com/RiCSaucd/opvalid.
+
+# Project context (optional)
+# Add only constraints that should guide OpenSpec artifacts and workflows.
+# Include constraints an agent cannot infer by reading the code.
+# Keep general project documentation and discoverable codebase facts out.
+# Example:
+#   context: |
+#     Designs and tasks must cover Windows, macOS, and Linux
+#     Write all artifacts in Spanish
+
+# Per-artifact rules (optional)
+# Add custom rules for specific artifacts.
+# Example:
+#   rules:
+#     proposal:
+#       - Keep proposals under 500 words
+#       - Always state what is out of scope
+#     tasks:
+#       - Break tasks into chunks of max 2 hours
+
+# Per-operation guidance (optional)
+# Add advisory guidance for how apply and archive work should be conducted.
+# This is separate from artifact rules above.
+# Example:
+#   operations:
+#     apply:
+#       guidance:
+#         - Keep test summaries concise
+#     archive:
+#       guidance:
+#         - Summarize the archive outcome before finishing

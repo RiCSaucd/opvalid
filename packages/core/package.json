@@ -1,0 +1,22 @@
+{
+  "name": "@opvalid/core",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Pack builder, supersedes graph, and LaunchDarkly/Unleash parsers for opvalid.",
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "yaml": "^2.8.1"
+  }
+}
